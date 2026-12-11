@@ -1,0 +1,182 @@
+[
+  {
+    "test": "Ö5: başlık, alt metin ve label",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: Tab ile atlama bağlantısı",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: ana içerik odağı",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: klavye ile form alanları",
+    "passed": true,
+    "detail": "['A:brand', 'A:Hakkımda', 'A:Projeler', 'A:İletişim', 'A:cta', 'A:HTML ve CSS öğrenme kaynağı: MDN', 'INPUT:name', 'INPUT:email', 'TEXTAREA:message', '']"
+  },
+  {
+    "test": "Ö5: 320px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: 320px buton genişliği",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: 390px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: 390px buton genişliği",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: 768px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: 768px buton genişliği",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: 769px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: 1280px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö5: JavaScript hatası yok",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "test": "Ö6: başlık, alt metin ve label",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: Tab ile atlama bağlantısı",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: ana içerik odağı",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: klavye ile form alanları",
+    "passed": true,
+    "detail": "['A:brand', 'A:Hakkımda', 'A:Projeler', 'A:İletişim', 'BUTTON:themeToggle', 'A:cta', 'A:HTML ve CSS öğrenme kaynağı: MDN', 'BUTTON:likeButton', 'INPUT:name', 'INPUT:email', 'TEXTAREA:message', 'BUTTON:gonder-buton', '']"
+  },
+  {
+    "test": "Ö6: 320px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: 320px buton genişliği",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: 390px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: 390px buton genişliği",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: 768px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: 768px buton genişliği",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: 769px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: 1280px taşma ve grid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: karanlık tema",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: aydınlık tema",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: beğeni ekleme",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: beğeni geri alma",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: empty",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: invalid",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: message",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: success",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: XSS denemesi DOM’a eklenmedi",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: ağ isteği yok ve depolama API çağrısı yok (statik)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Ö6: JavaScript hatası yok",
+    "passed": true,
+    "detail": "[]"
+  }
+]
