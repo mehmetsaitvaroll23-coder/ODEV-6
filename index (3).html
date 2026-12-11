@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ekonomi ve Finans | Öğrenci Portfolyosu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ana içeriğe geç</a>
+  <header class="top"><div class="wrap nav">
+    <a class="brand" href="#main">FİNANS<span>.</span></a>
+    <nav aria-label="Ana menü"><a href="#hakkimda">Hakkımda</a><a href="#projeler">Projeler</a><a href="#iletisim">İletişim</a></nav>
+    <button id="themeToggle" type="button" aria-pressed="false">Karanlık mod</button>
+  </div></header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" id="hakkimda" aria-labelledby="intro">
+      <div><p class="eyebrow">GEP1316 / KODLAMA OKURYAZARLIĞI</p>
+      <h1 id="intro">Merhaba, ben Mehmet<br>Sait Varol.</h1>
+      <p>Ekonomi ve finans alanlarına odaklanan; finansal analiz, sayısal değerlendirme ve kodlama becerilerini bir arada kullanarak karar süreçlerine değer katan bir adayım.</p>
+      <a class="cta" href="#projeler">Çalışmalarımı incele</a></div>
+      <img src="profil.svg" width="240" height="190" alt="Çubuk grafik ve hesap makinesi içeren finans temalı çizim">
+    </section>
+    <section aria-labelledby="interests"><h2 id="interests">İlgi alanlarım</h2><ul class="tags"><li>Ekonomi</li><li>Finansal analiz</li><li>Veri analizi</li><li>Kodlama</li></ul></section>
+    <section id="projeler" aria-labelledby="projects"><h2 id="projects">Ders ve proje çalışmalarım</h2>
+      <div class="cards"><article><p class="eyebrow">01 / FİNANS</p><h3>KDV ve Kâr Marjı Aracı</h3><p>Fiyatlandırma ve vergi/kâr hesaplarını hızlı yapmaya yönelik Python betiği.</p></article>
+      <article><p class="eyebrow">02 / EKONOMİ</p><h3>Başabaş Analizi</h3><p>İşletme maliyetleri ile satış hacmi arasındaki dengeyi hesaplayan model.</p></article>
+      <article><p class="eyebrow">03 / KAYIT</p><h3>Kasa Takip Çalışması</h3><p>Temel kasa akışını kaydetmeye ve kontrol etmeye odaklanan proje.</p></article></div>
+      <p class="project-note"><a href="https://developer.mozilla.org/">HTML ve CSS öğrenme kaynağı: MDN Web Docs</a></p>
+      <div class="interaction"><button id="likeButton" type="button" aria-pressed="false">Beğen</button> <span id="likeCount" role="status">0 beğeni</span></div>
+    </section>
+    <section id="iletisim" class="contact" aria-labelledby="contactTitle"><h2 id="contactTitle">İletişim</h2>
+      <p id="privacy">Bu form yalnızca tarayıcıda doğrulama yapar. Ad, e-posta ve mesaj kaydedilmez veya sunucuya gönderilmez. Gerçek kişisel veri kullanmayın.</p>
+      <form id="contactForm" aria-describedby="privacy" method="get" action="#iletisim" novalidate>
+        <div class="fields"><div><label for="name">Ad (örnek)</label><input id="name" aria-describedby="formStatus" type="text" required maxlength="60" autocomplete="off"></div>
+        <div><label for="email">E-posta (örnek)</label><input id="email" aria-describedby="formStatus" type="email" required maxlength="120" autocomplete="off"></div></div>
+        <label for="message">Mesaj (örnek)</label><textarea id="message" aria-describedby="formStatus" rows="3" maxlength="500" required></textarea>
+        <button class="gonder-buton" type="submit" disabled>Formu doğrula</button>
+        <noscript>Form doğrulama için JavaScript etkin olmalıdır.</noscript>
+        <p id="formStatus" role="status" class="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap">GEP1316 · Ekonomi ve Finans Portfolyosu · 2026</footer>
+</body>
+</html>

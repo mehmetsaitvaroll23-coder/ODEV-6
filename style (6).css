@@ -1,0 +1,43 @@
+/* Renk paleti ve temel kutu modeli */
+:root { --bg:#f1f5f9; --surface:#fff; --ink:#17283d; --muted:#41536a; --accent:#172554; --on-accent:#fff; --line:#64748b; --focus:#7c2d12; }
+* { box-sizing:border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin:0; font: 16px/1.55 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+.wrap { width:min(100% - 40px,1000px); margin-inline:auto; }
+.top { background:var(--surface); border-bottom:1px solid var(--line); }
+.nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-block:18px; flex-wrap:wrap; }
+nav { display:flex; gap:18px; flex-wrap:wrap; }
+a { color:var(--accent); text-underline-offset:3px; }
+.brand { font-weight:800; letter-spacing:.07em; text-decoration:none; color:var(--ink); }
+.brand span { color:var(--accent); }
+.skip { position:absolute; left:12px; top:-100px; background:var(--surface); padding:10px; z-index:2; }
+.skip:focus { top:8px; }
+:focus-visible { outline:4px solid var(--focus); outline-offset:4px; }
+.hero { display:grid; grid-template-columns:1.6fr 1fr; align-items:center; gap:32px; padding:32px; background:var(--surface); border-radius:18px; margin-top:24px; }
+.hero img { width:100%; max-width:240px; height:auto; justify-self:center; }
+h1 { font-size:clamp(30px,4vw,48px); line-height:1.12; margin:8px 0 12px; }
+h2 { font-size:23px; margin:0 0 12px; } h3 { font-size:18px; margin:4px 0 8px; }
+p { margin:0 0 12px; color:var(--muted); }
+.eyebrow { font-size:12px; font-weight:750; letter-spacing:.08em; color:var(--accent); }
+section { margin-block:24px; }
+.cta,button { display:inline-block; background:var(--accent); color:var(--on-accent); padding:10px 16px; border:0; border-radius:8px; font:inherit; font-weight:650; text-decoration:none; cursor:pointer; }
+button:disabled { cursor:default; }
+.tags { display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:0; list-style:none; }
+.tags li { background:var(--surface); padding:7px 12px; border-radius:20px; border:1px solid var(--line); }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+article,.contact { background:var(--surface); padding:20px; border-radius:14px; }
+article p:last-child { margin-bottom:0; }
+.fields { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+label { display:block; font-weight:650; margin:8px 0 4px; }
+input,textarea { display:block; width:100%; border:1px solid var(--line); border-radius:8px; padding:10px; font:inherit; color:var(--ink); background:var(--surface); }
+textarea { resize:vertical; margin-bottom:12px; }
+footer { color:var(--muted); font-size:14px; padding-bottom:24px; }
+@media (max-width:768px) { .wrap { width:calc(100% - 28px); } .hero,.cards,.fields { grid-template-columns:1fr; } .hero { padding:20px; gap:16px; } .hero img { max-width:180px; } nav { gap:12px; } .gonder-buton { width:100%; } }
+
+.project-note { margin-top:12px; font-size:14px; }
+
+/* Ödev 6: etkileşim ve karanlık tema */
+body.dark { --bg:#101b2a; --surface:#1e293b; --ink:#f1f5f9; --muted:#cbd5e1; --accent:#7dd3fc; --on-accent:#102033; --line:#94a3b8; --focus:#fbbf24; }
+.interaction { margin-top:14px; display:flex; align-items:center; gap:12px; }
+.status { margin:12px 0 0; font-weight:650; }
+[aria-invalid="true"] { border:2px solid var(--focus); }
